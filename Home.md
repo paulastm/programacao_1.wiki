@@ -1,0 +1,45 @@
+# Códigos exemplos para aulas de Programação 1 com python.
+
+## Estrutura condicional: 
+1) Cálculo das raízes de uma equação de 20. grau.
+
+## Estrutura de repetição: 
+1) 2520 é o menor número que pode ser dividido por cada um dos números de 1 até 10 sem qualquer resto. Qual é o menor número positivo que é igualmente divisível por todos os números de 1 até 20? Duas soluções diferentes a seguir.
+
+Solução 1: 
+
+```python
+y=0
+cont=0
+while cont!=20: 
+         y+=1
+         cont=0
+         for z in range (1,21):
+            if y%z==0:
+             cont+=1
+print (y)
+```
+
+Solução 2:
+
+```python
+n=0
+status=True
+while status:
+	divisor=1
+	n=n+1
+	continua=True
+	while continua and divisor<=20:
+		if n%divisor!=0:
+			continua=False
+		else:
+			divisor=divisor+1
+	
+	if continua:
+		status=False
+
+print(n)
+```
+			
+
+
