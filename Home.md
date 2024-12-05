@@ -20,7 +20,9 @@ while cont!=20:
 print (y)
 ```
 
-Solução 2:
+***
+
+Solução 2: _Amanda, obrigada!_
 
 ```python
 n=0
