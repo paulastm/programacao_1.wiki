@@ -40,6 +40,7 @@ while status:
 
 print(n)
 ```
-			
 
+## Exemplos com listas: 		
+1)
 
