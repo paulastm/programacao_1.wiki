@@ -46,3 +46,21 @@ print(n)
 ## Exemplos com listas: 		
 1)
 
+
+## Exemplos com modularização:
+1) Cálculo do fatorial:
+
+```python
+def fatorial (numero):
+    fat = 1
+    c = 1
+    while c <= numero:
+        fat = fat * c
+        c = c + 1
+    return fat
+
+n=int(input())
+resposta = fatorial (n)
+print(n,"!=", resposta)
+```
+
