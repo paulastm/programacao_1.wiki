@@ -64,3 +64,22 @@ resposta = fatorial (n)
 print(n,"!=", resposta)
 ```
 
+## Exemplos de recursividade:
+1) Cálculo da potência
+```python
+def potencia(base, expoente):
+	if expoente==0:
+		return 1
+	else:
+		return base * potencia(base,expoente-1)
+```
+2) Imprimir os números naturais de 0 até n. 
+Exemplo: 0 2 3 4
+```python
+def imprime(n) : 
+	if n==0:
+		print(n)
+	else:
+		imprime(n-1)
+		print(n)
+```
