@@ -43,9 +43,6 @@ while status:
 print(n)
 ```
 
-## Exemplos com listas: 		
-1)
-
 
 ## Exemplos com modularização:
 1) Cálculo do fatorial:
