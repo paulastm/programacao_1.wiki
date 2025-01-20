@@ -83,3 +83,12 @@ def imprime(n) :
 		imprime(n-1)
 		print(n)
 ```
+3) Soma dos elementos de um vetor. n é a quantidade de elementos.
+``python
+#não usa slicing
+def somaVetor(lista, n):
+	if n==1:
+		return lista[n-1]
+	else:
+		return  lista[n-1]+somaVetor(lista,n-1)
+```
